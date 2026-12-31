@@ -5,4 +5,8 @@ h1{
 p{
 color:"yellow";
   background-color:"blue";
+  boader:"1px solid black";
+  font-style:"italic";
+  height:100px;
+  width:200px;
 }
